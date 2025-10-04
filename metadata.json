@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Matrimony",
+  "description": "An intelligent matrimonial app that uses Gemini to find your perfect match based on your preferences. Fill in what you're looking for in a partner, and let AI discover the most compatible profiles from our curated list.",
+  "requestFramePermissions": []
+}
